@@ -15,10 +15,10 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
-      - name: Grant execute permission for gradlew
-        run: chmod +x gradlew
+      - name: Set up Gradle
+        uses: gradle/gradle-build-action@v3
       - name: Build with Gradle
-        run: ./gradlew build
+        run: gradle build --no-daemon
       - name: Upload JAR artifact
         uses: actions/upload-artifact@v4
         with:
