@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="neonstrip"
+version="1.0.0"
+displayName="Neon Strip Light"
+description='''16 renkli neon şerit ışık blokları.'''
+
+[[dependencies.neonstrip]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
